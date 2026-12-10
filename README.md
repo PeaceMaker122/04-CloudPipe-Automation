@@ -204,7 +204,7 @@ The monitoring flow was also tested for real. The site was broken so it returned
 
 ## The Live Site
 
-The finished production site is live at `https://stiaan.click`. A separate staging environment is used internally for testing changes before they reach production.
+The finished production site ran at `https://stiaan.click`; the infrastructure has since been torn down, so the screenshots and video walkthroughs show it running. A separate staging environment is used internally for testing changes before they reach production.
 
 ![Live production site](screenshots/22-live-site-production.png)
 *The live production site.*
